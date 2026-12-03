@@ -6,7 +6,7 @@ on:
       server_ip:
         description: 'Server IP of Application'
         required: true
-        default: '127.0.0.1'
+        default: '3.232.243.60'
 
 jobs:
   zap-baseline:
