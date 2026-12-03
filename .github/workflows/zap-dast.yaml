@@ -38,7 +38,7 @@ jobs:
 
       - name: Fail Pipeline if Medius Risk
         run: |
-          medium=$(jq '[.site[].alerts[] | select(.riskcode=="3")] | length' report_json.json)
+          medium=$(jq '[.site[].alerts[] | select(.riskcode=="2")] | length' report_json.json)
           if [ "$medium" -gt 0 ]; then
             echo "❌ Medium severity alerts found — blocking pipeline"
             exit 1
